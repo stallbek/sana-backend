@@ -39,7 +39,7 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-      - uses: github/codeql-action/init@f3c49fd1ef3281abc41069b3dd22807a60c963f6
+      - uses: github/codeql-action/init@7bac640ac6f64ac363059485c29a32930e1abf66
         with:
           languages: java-kotlin
           queries: security-extended
